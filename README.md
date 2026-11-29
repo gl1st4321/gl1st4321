@@ -5,7 +5,11 @@
 <p align="center">
   <a href="https://github.com/gl1st4321/UniNet"><strong>UniNet</strong></a>
   &nbsp;✦&nbsp;
-  <a href="https://github.com/gl1st4321/avtobuy-site"><strong>AvtoBuy</strong></a>
+  <a href="https://t.me/avtobuy_game"><strong>AvtoBuy</strong></a>
+</p>
+
+<p align="center">
+  <img src="./github-anime-gallery.png" width="580" alt="Four anime scenes: a smile in a library, a field of flowers, three friends, and a quiet night at a laptop">
 </p>
 
 <p align="center">
